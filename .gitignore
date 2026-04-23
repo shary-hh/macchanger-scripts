@@ -1,0 +1,10 @@
+# Logs
+*.log
+/var/log/macchanger_events.log
+
+# Temporary files
+*.swp
+*~
+
+# System files
+.DS_Store
